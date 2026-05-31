@@ -1,0 +1,10 @@
+name: <your project name>
+services:
+    grafana-enterprise:
+        ports:
+            - 3000:3000
+        container_name: grafana
+        environment: 
+            - GF_INSTALL_PLUGINS=influxdata-flightsql-datasource
+        image: grafana/grafana-enterprise
+        restart: unless-stopped
